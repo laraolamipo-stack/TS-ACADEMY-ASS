@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My HTML Challenge</title>
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="logo"><span>🌍</span> Global Connect</div>
+    <nav>
+      <a href="#contact-section">Contact Us</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+    <section class="intro-section">
+      <h1>Welcome to Our Urban Network</h1>
+      <p>We are dedicated to connecting people across the most vibrant cities in the country. Our mission is to provide data-driven insights into urban growth and community development.</p>
+    </section>
+
+    <hr>
+
+    <section class="video-section">
+      <h2>Experience Our Vision</h2>
+      <video width="100%" autoplay muted loop>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <hr>
+
+    <section class="image-section">
+      <h2>Urban Photography</h2>
+      <figure>
+        <img src="https://picsum.photos/id/103/800/400" alt="A serene landscape representing our peaceful environment">
+        <figcaption>A view of the natural landscapes we aim to protect within our urban planning projects.</figcaption>
+      </figure>
+    </section>
+
+    <hr>
+
+    <section class="table-section">
+      <h2>City Branch Statistics</h2>
+      <table>
+        <caption>Current Data on Local Branch Operations</caption>
+        
+        <thead>
+          <tr>
+            <th scope="col">Branch City</th>
+            <th scope="col">Year Established</th>
+            <th scope="col">Operational Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Lagos</th>
+            <td>2010</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <th scope="row">Abuja</th>
+            <td>2015</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <th scope="row">Port Harcourt</th>
+            <td>2018</td>
+            <td>Expansion</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="contact-section" class="form-section">
+      <h2>Get In Touch</h2>
+      <form>
+        <div class="form-group">
+          <label for="full-name">Full Name:</label>
+          <input type="text" id="full-name" name="full-name" required minlength="10" maxlength="20">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" required maxlength="11">
+        </div>
+
+        <div class="form-group">
+          <label for="city-select">Select Your City:</label>
+          <select id="city-select" name="city" required>
+            <option value="">--Please choose a city--</option>
+            <option value="lagos">Lagos</option>
+            <option value="abuja">Abuja</option>
+            <option value="kano">Kano</option>
+            <option value="ibadan">Ibadan</option>
+            <option value="ph">Port Harcourt</option>
+            <option value="benin">Benin City</option>
+            <option value="maiduguri">Maiduguri</option>
+            <option value="zaria">Zaria</option>
+            <option value="aba">Aba</option>
+            <option value="jos">Jos</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required maxlength="100"></textarea>
+        </div>
+
+        <button type="submit">Submit Form</button>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer class="main-footer">
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+      </ul>
+    </nav>
+    <p>&copy; 2024 Urban Network Project</p>
+  </footer>
+
+</body>
+</html>
